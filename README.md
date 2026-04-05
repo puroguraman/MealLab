@@ -1,4 +1,6 @@
 🍲 MealLab - Java Recipe Discovery App
+
+
 📝 Description
 MealLab is a desktop application designed to bridge the gap between hungry users and global cuisine. By leveraging the TheMealDB REST API, the app allows users to explore thousands of recipes through an intuitive interface. It features local data persistence using JSON, ensuring that your favorite meals are always just a click away, even across sessions.
 
